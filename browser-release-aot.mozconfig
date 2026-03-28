@@ -1,0 +1,16 @@
+ac_add_options --enable-application=browser
+ac_add_options --enable-optimize
+ac_add_options --enable-release
+ac_add_options --enable-warnings-as-errors
+ac_add_options --enable-ccache=sccache
+ac_add_options --enable-tests
+ac_add_options --enable-build-backends=CompileDB,RecursiveMake
+ac_add_options --enable-explicit-resource-management
+ac_add_options --enable-jitspew
+
+ac_add_options --enable-aot-ics-enforce
+ac_add_options --enable-aot-ics-force
+ac_add_options --enable-aot-ics
+
+mk_add_options MOZ_PARALLEL_BUILD=2
+mk_add_options MOZ_OBJDIR=@TOPSRCDIR@/build-browser-release-aot
